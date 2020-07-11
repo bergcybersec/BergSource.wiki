@@ -1,4 +1,4 @@
-## Source List 
+## Resource List 
 
 * [Docker for Pentesters](https://blog.ropnop.com/docker-for-pentesters/)
 * [Introduction to Offensice Security](https://docs.google.com/presentation/d/1GE2ChlPUYUtZOMX0Vn4-U5jiNxj0OMHuF_ubrsfbZwk/edit?usp=sharing)

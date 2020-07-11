@@ -13,4 +13,4 @@
 > * [Solving a Pwnable CTF challenge](https://www.youtube.com/watch?v=OqTpc_ljPYk)
 > * [Making a Reverse Shell GUI](https://youtu.be/XI0VbhMonKc)
 
-_Stay tuned for more ... _
+_Stay tuned for more ..._
